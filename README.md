@@ -22,4 +22,6 @@ A modified build of PhET's [My Solar System](https://phet.colorado.edu/en/simula
 Interactive Simulations</a>
 at the University of Colorado Boulder. This is an unofficial adaptation, not a PhET release. The original simulation (with fading paths) is at: https://phet.colorado.edu/en/simulation/my-solar-system
 
+This project is licensed under GPL-3.0, see [LICENSE](LICENSE). Some dependencies use other licenses (see upstream repos).
+
 Custom-made for my former physics teacher, Mr. Chris Strahler.
